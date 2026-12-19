@@ -17,8 +17,6 @@ A sala combina quatro paredes, dois sofás, um tapete, plantas e livros. Na capt
 | Ponto de vista do usuário | `[BuildingBlock] Camera Rig` |
 | Rastreamento das mãos e dos controles | Blocos `Hand Tracking` e `Controller Tracking` dos lados esquerdo e direito |
 
-Uma forma de avaliar a composição é comparar a vista superior da sala com a perspectiva da câmera. Observe a altura dos sofás, o espaço livre diante do tapete e a distância entre os móveis e as paredes.
-
 ## Como abrir o projeto
 
 1. Clone o repositório ou extraia o ZIP completo. Mantenha as pastas `Assets`, `Packages` e `ProjectSettings` na mesma pasta raiz.
